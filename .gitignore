@@ -1,3 +1,6 @@
+.venv/
 venv/
-mlruns/
+.idea/
+mlartifacts/
+mlflow.db
 __pycache__/
